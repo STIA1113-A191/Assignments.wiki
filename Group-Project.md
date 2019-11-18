@@ -6,7 +6,7 @@ The service promises the delivery of goods or mails the next day. The table belo
 ![](https://github.com/STIA1113-A191/Assignments/blob/master/Image1.png)
 
 ### 2. Same-Day Delivery
-For this service, your shipment will arrive on the same day in the same city area. The table below shows the payment rates by weight and city type.
+For this service, your shipment will arrive on the same day in the same town area. The table below shows the payment rates by weight and town-type.
 
 ![](https://github.com/STIA1113-A191/Assignments/blob/master/Image2.png)
 
@@ -24,9 +24,9 @@ Pos Ekspres is the fastest and most convenient delivery service for those who wa
 You are required to develop Pos Laju application using Java programming language. The application should be able to:
 
 1. Check the payment rates by zone, weight and package type for the Next-Day Delivery.
-1. Check the payment rates by weight and city-type for the Same-Day Delivery.
-1. Check the price for Prepaid Box & Envelope.
-1. Check the price for Pos Ekspres.
+1. Check the payment rates by weight and town-type for the Same-Day Delivery.
+1. Check the price by weight for Prepaid Box & Envelope.
+1. Check the price by weight for Pos Ekspres.
 1. A customer can buy more than one Box, Envelope or Pos Ekspres. A customer also can post more than one item. Calculate the total price.
 1. Display a receipt for all the transactions.
 
